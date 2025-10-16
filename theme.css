@@ -1,0 +1,27 @@
+body {
+  background: #0d0d0d !important;
+  color: #e0e0e0 !important;
+  font-family: "Poppins", sans-serif !important;
+}
+
+.tlk-message {
+  background: #1a1a1a !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  margin: 4px 0 !important;
+}
+
+.tlk-user {
+  color: #00bfa5 !important;
+  font-weight: 600 !important;
+}
+
+.tlk-header,
+.tlk-footer {
+  background: #111 !important;
+  border: none !important;
+}
+
+a {
+  color: #00bfa5 !important;
+}
